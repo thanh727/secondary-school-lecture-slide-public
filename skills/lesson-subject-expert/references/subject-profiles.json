@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "id": "technology",
+      "title": "Công nghệ",
+      "aliases": [
+        "Cong nghe",
+        "Technology"
+      ],
+      "grades": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "checks": [
+        {
+          "id": "TECH-01",
+          "criterion": "Đối chiếu phạm vi khái niệm, sản phẩm, vật liệu và quy trình đúng lớp/SGK."
+        },
+        {
+          "id": "TECH-02",
+          "criterion": "Phân biệt chức năng, vật liệu, tiêu chí lựa chọn, cách sử dụng/bảo quản; thuật ngữ và ký hiệu nhãn phải chính xác."
+        },
+        {
+          "id": "TECH-03",
+          "criterion": "Tình huống gia đình, sản phẩm và thực hành phù hợp điều kiện Việt Nam; an toàn, tiết kiệm và không áp đặt giới tính/kinh tế."
+        },
+        {
+          "id": "TECH-04",
+          "criterion": "Đánh giá quyết định công nghệ dựa trên tiêu chí, có nhiều lựa chọn hợp lý khi nguồn cho phép."
+        },
+        {
+          "id": "TECH-05",
+          "criterion": "Với lớp 6 và chủ đề trang phục: xác minh phân loại, vai trò, đặc điểm, nhãn và phạm vi từng bài trong đúng bộ sách; không đưa nội dung bài sau thành yêu cầu bắt buộc nếu không được giao."
+        }
+      ]
+    },
+    {
+      "id": "mathematics",
+      "title": "Toán",
+      "aliases": [
+        "Toan",
+        "Math",
+        "Mathematics"
+      ],
+      "grades": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "checks": [
+        {
+          "id": "MATH-01",
+          "criterion": "Xác minh định nghĩa, điều kiện áp dụng, ký hiệu, phép tính và lời giải độc lập."
+        },
+        {
+          "id": "MATH-02",
+          "criterion": "Đối chiếu hình học, quan hệ tọa độ, thang đo; hình minh họa không được thay chứng minh."
+        },
+        {
+          "id": "MATH-03",
+          "criterion": "Kiểm tra lời giải thay thế, mức độ nhận biết/thông hiểu/vận dụng phù hợp yêu cầu và dữ kiện thực tế."
+        }
+      ]
+    },
+    {
+      "id": "natural-sciences",
+      "title": "Khoa học tự nhiên",
+      "aliases": [
+        "KHTN",
+        "Khoa hoc tu nhien",
+        "Natural Sciences"
+      ],
+      "grades": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "checks": [
+        {
+          "id": "SCI-01",
+          "criterion": "Xác minh dấu hiệu, cơ chế, định luật, đơn vị và mô hình đúng phân môn Vật lí/Hóa học/Sinh học với nguồn."
+        },
+        {
+          "id": "SCI-02",
+          "criterion": "Phân biệt dữ liệu quan sát, diễn giải, giả thuyết, mô hình và minh họa AI; không tạo số liệu thí nghiệm giả."
+        },
+        {
+          "id": "SCI-03",
+          "criterion": "Thực hành có an toàn, thiết bị phù hợp trường THCS, kiểm tra biến/đối chứng và cách đọc dữ liệu theo mức học."
+        }
+      ]
+    },
+    {
+      "id": "literature",
+      "title": "Ngữ văn",
+      "aliases": [
+        "Ngu van",
+        "Literature"
+      ],
+      "grades": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "checks": [
+        {
+          "id": "LIT-01",
+          "criterion": "Xác minh tác giả, trích đoạn hợp lệ, thể loại và bối cảnh; không sáng tác rồi gắn tên tác giả."
+        },
+        {
+          "id": "LIT-02",
+          "criterion": "Tách nhận xét có dẫn chứng từ suy diễn; chấp nhận cách hiểu hợp lý, nhiệm vụ đọc/viết/nói/nghe đúng mục tiêu."
+        },
+        {
+          "id": "LIT-03",
+          "criterion": "Kiểm tra tiếng Việt, diễn đạt, bố cục câu hỏi; tránh áp đặt đáp án duy nhất cho nhiệm vụ mở."
+        }
+      ]
+    },
+    {
+      "id": "history-geography",
+      "title": "Lịch sử và Địa lí",
+      "aliases": [
+        "Lịch sử và Địa lý",
+        "Lich su va Dia li",
+        "Lịch sử",
+        "Địa lí",
+        "Địa lý",
+        "History and Geography"
+      ],
+      "grades": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "checks": [
+        {
+          "id": "HG-01",
+          "criterion": "Chọn phân môn; đối chiếu trình tự, niên đại, tư liệu, địa danh, đơn vị hành chính đúng thời điểm và phụ lục chương trình hiện hành."
+        },
+        {
+          "id": "HG-02",
+          "criterion": "Bản đồ, ranh giới, chú giải, tỷ lệ và nguồn dữ liệu phải kiểm chứng; hình tái dựng không được trình bày như tư liệu gốc."
+        },
+        {
+          "id": "HG-03",
+          "criterion": "Phân biệt nguồn sơ cấp, nhận xét và lập luận; kiểm tra tác động thay đổi địa giới/dữ liệu tới câu hỏi và đáp án."
+        }
+      ]
+    },
+    {
+      "id": "civic-education",
+      "title": "Giáo dục công dân",
+      "aliases": [
+        "GDCD",
+        "Giao duc cong dan",
+        "Civic Education"
+      ],
+      "grades": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "checks": [
+        {
+          "id": "CIV-01",
+          "criterion": "Đối chiếu khái niệm đạo đức, pháp luật và văn bản còn hiệu lực theo lớp; không tự tạo quy định, mức phạt."
+        },
+        {
+          "id": "CIV-02",
+          "criterion": "Tình huống công bằng, tôn trọng khác biệt, an toàn và quyền riêng tư; không ép học sinh tiết lộ chuyện gia đình."
+        },
+        {
+          "id": "CIV-03",
+          "criterion": "Đáp án thể hiện lý do và ứng xử phù hợp bối cảnh; phân biệt giá trị, quy tắc trường và quy định pháp luật."
+        }
+      ]
+    },
+    {
+      "id": "informatics",
+      "title": "Tin học",
+      "aliases": [
+        "Tin hoc",
+        "Tin học",
+        "Informatics"
+      ],
+      "grades": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "checks": [
+        {
+          "id": "ICT-01",
+          "criterion": "Xác minh thuật toán, dữ liệu, cú pháp, phiên bản phần mềm; chạy hoặc đối chiếu ví dụ/đầu ra."
+        },
+        {
+          "id": "ICT-02",
+          "criterion": "Bảo mật, quyền riêng tư, bản quyền, ứng xử số đúng mức; không yêu cầu email, tài khoản hay dữ liệu học sinh không cần thiết."
+        },
+        {
+          "id": "ICT-03",
+          "criterion": "Hoạt động phù hợp thiết bị của lớp, có phương án offline/không thiết bị khi cần."
+        }
+      ]
+    },
+    {
+      "id": "foreign-language",
+      "title": "Ngoại ngữ",
+      "aliases": [
+        "Ngoai ngu",
+        "Tiếng Anh",
+        "Tieng Anh",
+        "English",
+        "Foreign Language"
+      ],
+      "grades": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "checks": [
+        {
+          "id": "LANG-01",
+          "criterion": "Xác minh ngôn ngữ đích, chương trình/SGK, mức độ và mẫu ngữ pháp, từ vựng đúng ngữ cảnh."
+        },
+        {
+          "id": "LANG-02",
+          "criterion": "Kiểm tra nghe/nói/đọc/viết, phát âm/IPA hoặc audio khi dùng; đáp án theo ngữ dụng, tránh ví dụ dịch máy sai."
+        },
+        {
+          "id": "LANG-03",
+          "criterion": "Thiết kế nhiệm vụ giao tiếp phù hợp lứa tuổi; giải thích điểm khác biệt ngôn ngữ và văn hóa không định kiến."
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "title": "Âm nhạc",
+      "aliases": [
+        "Am nhac",
+        "Music"
+      ],
+      "grades": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "checks": [
+        {
+          "id": "MUS-01",
+          "criterion": "Đối chiếu nhịp, cao độ, trường độ, ký hiệu và nguồn tác phẩm; không làm sai nhạc lý."
+        },
+        {
+          "id": "MUS-02",
+          "criterion": "Minh họa nghe và thực hành an toàn, vừa sức, phù hợp điều kiện lớp; tài nguyên được phép sử dụng."
+        }
+      ]
+    },
+    {
+      "id": "visual-arts",
+      "title": "Mĩ thuật",
+      "aliases": [
+        "Mỹ thuật",
+        "Mi thuat",
+        "My thuat",
+        "Visual Arts"
+      ],
+      "grades": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "checks": [
+        {
+          "id": "ART-01",
+          "criterion": "Xác minh thuật ngữ, chất liệu, kỹ thuật và bối cảnh tác phẩm, phân biệt nguồn gốc/tái dựng."
+        },
+        {
+          "id": "ART-02",
+          "criterion": "Hoạt động sáng tạo có lựa chọn, tiêu chí phù hợp tuổi và an toàn dụng cụ; không yêu cầu sao chép y hệt."
+        }
+      ]
+    },
+    {
+      "id": "physical-education",
+      "title": "Giáo dục thể chất",
+      "aliases": [
+        "GDTC",
+        "Giao duc the chat",
+        "Physical Education"
+      ],
+      "grades": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "checks": [
+        {
+          "id": "PE-01",
+          "criterion": "Kiểm tra tư thế, trình tự, mức độ vận động, điều kiện sân bãi và giám sát."
+        },
+        {
+          "id": "PE-02",
+          "criterion": "Phân hóa theo sức khỏe/khả năng, không ép cường độ hay định kiến hình thể; cần giáo viên kiểm tra thực hành trực tiếp."
+        }
+      ]
+    },
+    {
+      "id": "experiential-career",
+      "title": "Hoạt động trải nghiệm, hướng nghiệp",
+      "aliases": [
+        "HĐTN-HN",
+        "Hoat dong trai nghiem huong nghiep",
+        "Experiential and Career Education"
+      ],
+      "grades": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "checks": [
+        {
+          "id": "EXP-01",
+          "criterion": "Nhiệm vụ có trải nghiệm, suy ngẫm, hành động phù hợp tuổi và điều kiện thực tế; tránh đánh đồng thành tích với điểm số."
+        },
+        {
+          "id": "EXP-02",
+          "criterion": "Bảo vệ dữ liệu và quyền lựa chọn của học sinh; nghề nghiệp đa dạng, không định kiến và không áp đặt."
+        }
+      ]
+    },
+    {
+      "id": "local-education",
+      "title": "Nội dung giáo dục của địa phương",
+      "aliases": [
+        "Giáo dục địa phương",
+        "GDĐP",
+        "Local Education"
+      ],
+      "grades": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "checks": [
+        {
+          "id": "LOCAL-01",
+          "criterion": "Xác minh tỉnh/thành và tài liệu giáo dục địa phương, đúng năm học/phiên bản, không sử dụng dữ liệu tỉnh khác."
+        },
+        {
+          "id": "LOCAL-02",
+          "criterion": "Kiểm tra lịch sử, địa danh, cộng đồng và văn hóa địa phương từ nguồn phù hợp; không rập khuôn cộng đồng."
+        }
+      ]
+    },
+    {
+      "id": "ethnic-language",
+      "title": "Tiếng dân tộc thiểu số",
+      "aliases": [
+        "Tieng dan toc thieu so",
+        "Ethnic Minority Language"
+      ],
+      "grades": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "checks": [
+        {
+          "id": "ETL-01",
+          "criterion": "Xác định ngôn ngữ cụ thể và văn bản chương trình, chính tả/âm vị từ tài liệu đúng; không tự giả định tương đương."
+        },
+        {
+          "id": "ETL-02",
+          "criterion": "Khi không có năng lực/nguồn đáng tin, HOLD và yêu cầu người có thẩm quyền ngôn ngữ kiểm tra."
+        }
+      ]
+    }
+  ]
+}

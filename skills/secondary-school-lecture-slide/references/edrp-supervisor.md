@@ -1,0 +1,14 @@
+# Lecture review supervisor
+
+Use the bundled lecture_supervisor.py for a current lesson requiring PLAN and FINAL review. Give it a private case workspace. The case journal is shared with quality_loop.py. Each command reads an authorized JSON receipt inside the case workspace and returns a JSON record or HOLD. Keep candidates and evidence immutable once referenced.
+
+1. Initialize the case with PLAN and FINAL, independent reviewer identities and approved specialists for the relevant lanes. Reviewers and production actors must have distinct identities.
+2. Request PLAN for the exact plan, Presenter or delivery candidate. Name the independent reviewer and the applicable education, visual, narration, animation or technical checks. The host returns a content-bound local packet. Use the relevant independent reviewer skill within the authorized scope.
+3. Submit the reviewer receipt with the exact packet identifier, reviewer, verdict, check results and findings. Each finding includes a modality, candidate artifact ID, component, exact wording, severity, blocking flag, required action and acceptance condition. A REVISE without a concrete finding cannot advance.
+4. Delegate each finding using the supervisor. It routes the reviewer’s modality to the matching specialist and binds the assignment to the exact wording. The specialist submits the exact before and after artifact references, a finding-specific result and source evidence. An unchanged artifact requires new evidence, validated rebuttal or a permitted, tracked deferral.
+5. Ask for targeted re-review only when the journal has current progress. Its packet includes findings, the accepted scope and the available evidence references. Keep source images within the authorized scope. Independent verification closes each finding. Closure refers to the same candidate the Reviewer assessed.
+6. Record PLAN, then perform the work the teacher has authorized. Run the same loop at FINAL. The supervisor rejects a PASS with required findings still open and returns OWNER_REVIEW_PENDING on a cleared FINAL. The teacher retains classroom and publication authority.
+
+For a narrated delivery, the video spec can name its PLAN journal in lecture_review.journal. Use lesson_video.py release-check with the case workspace and the journal before an Owner handoff. The historical technical verify command reports technical evidence. The release command additionally requires exact FINAL acceptance for the actual movie and records no release authority.
+
+This is a local receipt-driven host and supervisor. The CLI never chooses or invokes a model itself. A production host may send only the case-authorized packet content to an authorized specialist. CRO and CEE are optional. Resuming a case reuses its exact recorded requests, assignments and receipts.

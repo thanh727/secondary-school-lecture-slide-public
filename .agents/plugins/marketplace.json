@@ -1,0 +1,20 @@
+{
+  "name": "secondary-school-lecture-tools",
+  "interface": {
+    "displayName": "Secondary School Lecture Tools"
+  },
+  "plugins": [
+    {
+      "name": "secondary-school-lecture-slide",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

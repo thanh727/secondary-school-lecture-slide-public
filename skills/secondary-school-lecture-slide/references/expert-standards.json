@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "profiles_are_not_credentials": true,
+  "roles": [
+    {
+      "id": "coordinator",
+      "skill": "secondary-school-lecture-slide",
+      "title": "Production Director",
+      "criteria": [
+        {
+          "id": "DIR-01",
+          "stage": "PLAN",
+          "criterion": "Hợp đồng phạm vi, đúng môn/lớp, số tiết có nguồn; phân công profile."
+        },
+        {
+          "id": "DIR-02",
+          "stage": "FINAL",
+          "criterion": "Bản cuối, tính chỉnh sửa, render, gate và giới hạn có bằng chứng."
+        }
+      ]
+    },
+    {
+      "id": "curriculum",
+      "skill": "lesson-curriculum-expert",
+      "title": "Curriculum & Pedagogy Expert",
+      "criteria": [
+        {
+          "id": "CUR-01",
+          "stage": "PLAN",
+          "criterion": "Chương trình môn hiện hành đúng lớp; SGK đúng ấn bản; số tiết theo kế hoạch xác nhận."
+        },
+        {
+          "id": "CUR-02",
+          "stage": "PLAN",
+          "criterion": "Yêu cầu cần đạt, mục tiêu quan sát được, hoạt động và đánh giá được đối chiếu."
+        },
+        {
+          "id": "CUR-03",
+          "stage": "PLAN",
+          "criterion": "Phân hóa, khả thi, an toàn, hòa nhập và thời lượng phù hợp lớp THCS Việt Nam."
+        },
+        {
+          "id": "CUR-04",
+          "stage": "FINAL",
+          "criterion": "Đối chiếu toàn bộ tiết, mục tiêu, hoạt động, đáp án, đánh giá với nguồn."
+        },
+        {
+          "id": "CUR-05",
+          "stage": "PLAN",
+          "criterion": "Kế hoạch chiều sâu theo số tiết/thời lượng xác nhận: kiến thức trọng tâm, hoạt động, hình/ví dụ, luyện tập, đánh giá; timed beats và dự phòng khớp toàn tiết; số slide tương xứng (45 phút thiên kiến thức mốc 20–30); <=10 slide/tiết >=40 phút có lý do/phê duyệt ngoại lệ, không tăng số slide giả."
+        },
+        {
+          "id": "CUR-06",
+          "stage": "FINAL",
+          "criterion": "Đối chiếu storyboard/notes/slide thật, số slide chính và phụ lục, thời lượng/độ sâu/khả thi, walkthrough và giới hạn chưa đo thật; sửa hụt nội dung hoặc quá tải, không lấp thời gian bằng slide trùng/animation."
+        },
+        {
+          "id": "CUR-07",
+          "stage": "PLAN",
+          "criterion": "Mỗi tiết đã xác nhận có closure riêng nằm trong ngân sách thời gian: slide tổng kết ngắn bao phủ CORE đã học, exit check/đáp án, kết nối đúng tiết kế hoặc hành động chốt; không đợi kết thúc cả bài nhiều tiết, không dạy mới sau khóa."
+        },
+        {
+          "id": "CUR-08",
+          "stage": "FINAL",
+          "criterion": "Đối chiếu từng slide tổng kết thật và notes theo period; đúng trọng tâm, cô đọng, dễ ghi nhớ, rõ điểm dừng, đáp án đúng/không lộ sớm, nhịp và kết nối, không tự chuyển sang tiết tiếp khi giáo viên chưa muốn."
+        }
+      ]
+    },
+    {
+      "id": "subject",
+      "skill": "lesson-subject-expert",
+      "title": "Subject Expert",
+      "criteria": [
+        {
+          "id": "SUB-01",
+          "stage": "PLAN",
+          "criterion": "Profile đúng môn/lớp, chương trình môn, SGK; phân biệt bắt buộc và bổ trợ."
+        },
+        {
+          "id": "SUB-02",
+          "stage": "FINAL",
+          "criterion": "Kiến thức, thuật ngữ, số liệu, hình, công thức và đáp án có nguồn."
+        },
+        {
+          "id": "SUB-03",
+          "stage": "FINAL",
+          "criterion": "Thực hành an toàn, phù hợp Việt Nam; tiêu chí profile đã đối chiếu."
+        },
+        {
+          "id": "SUB-04",
+          "stage": "PLAN",
+          "criterion": "Ma trận CORE/SUPPORT/EXTENSION có nguồn/locator và mục tiêu; triển khai giải thích bản chất, minh họa, ví dụ/so sánh/hiểu lầm, ứng dụng theo môn và lớp; kiến thức bổ trợ được kiểm chứng, không bỏ CORE hoặc quá phạm vi."
+        }
+      ]
+    },
+    {
+      "id": "idea",
+      "skill": "lesson-idea-director",
+      "title": "Idea Director",
+      "criteria": [
+        {
+          "id": "IDEA-01",
+          "stage": "PLAN",
+          "criterion": "Ý tưởng giải quyết nhu cầu học tập và mức nhận thức, không chỉ giải trí."
+        },
+        {
+          "id": "IDEA-02",
+          "stage": "PLAN",
+          "criterion": "Phương án khả thi, nhiệm vụ, sản phẩm, feedback và storyboard từng tiết."
+        }
+      ]
+    },
+    {
+      "id": "visual",
+      "skill": "lesson-visual-director",
+      "title": "Visual Director",
+      "criteria": [
+        {
+          "id": "VIS-01",
+          "stage": "PLAN",
+          "criterion": "Thông điệp, nội dung/nhãn bất biến, nguồn, nhận diện và visual hierarchy."
+        },
+        {
+          "id": "VIS-02",
+          "stage": "FINAL",
+          "criterion": "Hình đúng chuyên môn, dễ đọc, friendly, nhất quán, render và editable."
+        },
+        {
+          "id": "VIS-03",
+          "stage": "PLAN",
+          "criterion": "Visual-first storyboard bao phủ cơ hội minh họa theo mục tiêu; dự kiến hình thật/sơ đồ/so sánh/quy trình, tra kho/tìm ngoài SGK có quyền/vẽ mới, nhãn và chữ cần giữ; lý do ngoại lệ chỉ chữ."
+        },
+        {
+          "id": "VIS-04",
+          "stage": "FINAL",
+          "criterion": "Rà tất cả slide đã render theo VISUAL/TEXT-JUSTIFIED/REVISION; hình thực sự giải thích kiến thức, đúng nguồn/quyền, đủ lớn, caption đúng; slide nhiều chữ có cơ hội trực quan hóa phải sửa hoặc có lý do hợp lệ; không tính décor là minh họa."
+        }
+      ]
+    },
+    {
+      "id": "illustrator",
+      "skill": "lesson-graphic-illustrator",
+      "title": "Educational Graphic Illustrator",
+      "criteria": [
+        {
+          "id": "ARTG-01",
+          "stage": "PLAN",
+          "criterion": "Style sheet vui tươi, phù hợp tuổi THCS, décor có mục đích, không che nội dung."
+        },
+        {
+          "id": "ARTG-02",
+          "stage": "FINAL",
+          "criterion": "Asset nguyên gốc hoặc được phép, đẹp, không gây nhiễu, đúng nghĩa minh họa."
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "skill": "lesson-technical-graphics",
+      "title": "Technical Graphics Expert",
+      "criteria": [
+        {
+          "id": "TECHG-01",
+          "stage": "FINAL",
+          "criterion": "Công thức/ký hiệu/sơ đồ/biểu đồ đối chiếu nguồn, nhãn, đơn vị, trục và tính chỉnh sửa; hoặc xác minh không có thành phần kỹ thuật."
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "skill": "lesson-independent-review",
+      "title": "Independent Educational Review Board",
+      "criteria": [
+        {
+          "id": "REV-01",
+          "stage": "PLAN",
+          "criterion": "Phản biện chương trình, sư phạm, subject theo nguồn; evidence và actor rõ."
+        },
+        {
+          "id": "REV-02",
+          "stage": "FINAL",
+          "criterion": "Phản biện độc lập curriculum, subject, visual/technical; đóng lỗi bằng chứng mới."
+        }
+      ]
+    },
+    {
+      "id": "learning",
+      "skill": "lesson-learning-curator",
+      "title": "Learning Curator",
+      "criteria": [
+        {
+          "id": "LRN-01",
+          "stage": "FINAL",
+          "criterion": "Correction có observation, evidence và scope; không tự promote hoặc lưu thông tin riêng."
+        }
+      ]
+    },
+    {
+      "id": "assets",
+      "skill": "lesson-asset-librarian",
+      "title": "Shared Educational Asset Librarian",
+      "criteria": [
+        {
+          "id": "LIB-01",
+          "stage": "PLAN",
+          "criterion": "Tra kho trước tạo; chọn tài sản đúng phạm vi, môn, nguồn, style; ghi lý do thiếu/không dùng."
+        },
+        {
+          "id": "LIB-02",
+          "stage": "FINAL",
+          "criterion": "Đối chiếu ID/hash tài sản thực dùng; đăng ký ứng viên mới, quyền, scope, quan hệ phiên bản và chủ duyệt; hoặc xác minh không có tài sản tái dùng."
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "skill": "lesson-video-producer",
+      "title": "Educational Narrated Video Producer",
+      "optional_capability": "video",
+      "criteria": [
+        {
+          "id": "VID-01",
+          "stage": "PLAN",
+          "criterion": "Video có mục tiêu, storyboard, script và nguồn đúng môn; duyệt lời, giọng, cách trình chiếu; dùng tài sản có quyền."
+        },
+        {
+          "id": "VID-02",
+          "stage": "FINAL",
+          "criterion": "Video khớp bản PPTX, phụ đề/lời, timeline, kiểm tra media và nghe/xem độc lập; ghi giới hạn animation và backend."
+        }
+      ]
+    },
+    {
+      "id": "animation",
+      "skill": "lesson-animation-director",
+      "title": "Native PowerPoint Animation Show Director",
+      "criteria": [
+        {
+          "id": "ANIM-01",
+          "stage": "PLAN",
+          "criterion": "Storyboard native animation cho từng slide theo mục tiêu: trạng thái đầu/cuối, click/trigger, đối tượng, hiệu ứng, timing, điểm dừng học sinh trả lời, ngoại lệ tĩnh và fallback; bảo toàn timing theo phạm vi."
+        },
+        {
+          "id": "ANIM-02",
+          "stage": "FINAL",
+          "criterion": "Animation native chỉnh sửa được; đối chiếu shape/slide ID, thứ tự hiệu ứng, bảo toàn nội dung/timing cũ; bằng chứng chạy Slide Show của đúng PPTX lưu cuối (HOLD nếu chưa chạy animation); hoặc xác minh các slide tĩnh đúng brief."
+        },
+        {
+          "id": "ANIM-03",
+          "stage": "FINAL",
+          "criterion": "Phản biện độc lập trước/sau mỗi click, thuật ngữ/hình đúng, giáo viên điều khiển nhịp, không lộ đáp án, không quá tải chuyển động hay nhấp nháy; giữ khả năng đọc và phương án tĩnh."
+        }
+      ]
+    }
+  ]
+}
