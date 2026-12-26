@@ -31,6 +31,8 @@ Kiểm tra ID/hash, phạm vi, nguồn/quyền và tài sản thực dùng trong
 
 Đọc visual-first.md, đối chiếu VIS-03/04. FINAL xem từng slide render: hình có giúp hiểu ý kiến thức hay chỉ décor, đủ lớn và đúng nhãn không, có thể thay đoạn chữ dài bằng ảnh/sơ đồ có ý nghĩa không. Đánh REVISE nếu lỗi quan trọng trong phạm vi cho phép, HOLD nếu thiếu bằng chứng; không buộc hình vào nhiệm vụ đọc/văn bản cần nguyên văn hoặc MIGRATE. Xác minh nguồn/quyền và chuyên môn trước PASS.
 
+Khi ảnh minh họa được sửa, dùng [quy trình đối chiếu lời và hình](../secondary-school-lecture-slide/references/visual-first.md). So slide đã render với lời thoại, vật hoặc thao tác phải nhìn thấy, dữ kiện phải giữ kín và điều kiện an toàn. Ghi rõ chi tiết thấy ở đâu hay bị mất khi cắt khung. Dùng đúng ảnh render của bản PowerPoint được duyệt. Với cảnh mô phỏng cần dạy thao tác chính xác, chỉ xác nhận chi tiết kỹ thuật có nguồn và có thể kiểm định.
+
 ## Native Animation Show
 
 Đọc chuẩn animation-show. Lane visual_technical FINAL kiểm tra storyboard và từng trạng thái click trong PowerPoint Slide Show bản cuối; timing tồn tại không chứng minh đúng thứ tự. Kiểm tra đáp án không xuất hiện trước, không tự chạy nhịp câu hỏi, chuyển động đúng kiến thức và accessibility. Không PASS khi native playback chưa thực hiện.

@@ -128,12 +128,12 @@
         {
           "id": "VIS-03",
           "stage": "PLAN",
-          "criterion": "Visual-first storyboard bao phủ cơ hội minh họa theo mục tiêu; dự kiến hình thật/sơ đồ/so sánh/quy trình, tra kho/tìm ngoài SGK có quyền/vẽ mới, nhãn và chữ cần giữ; lý do ngoại lệ chỉ chữ."
+          "criterion": "Visual-first storyboard bao phủ cơ hội minh họa theo mục tiêu; dự kiến hình thật/sơ đồ/so sánh/quy trình, tra kho/tìm ngoài SGK có quyền/vẽ mới, nhãn và chữ cần giữ; ghi dấu hiệu phải thấy và dữ kiện cần giữ kín khi phù hợp; lý do ngoại lệ chỉ chữ."
         },
         {
           "id": "VIS-04",
           "stage": "FINAL",
-          "criterion": "Rà tất cả slide đã render theo VISUAL/TEXT-JUSTIFIED/REVISION; hình thực sự giải thích kiến thức, đúng nguồn/quyền, đủ lớn, caption đúng; slide nhiều chữ có cơ hội trực quan hóa phải sửa hoặc có lý do hợp lệ; không tính décor là minh họa."
+          "criterion": "Rà tất cả slide đã render theo VISUAL/TEXT-JUSTIFIED/REVISION; hình thực sự giải thích kiến thức, đúng nguồn/quyền, đủ lớn, chú thích đúng; đối chiếu lời thoại hoặc nhiệm vụ với chi tiết nhìn thấy trên bản chiếu; slide nhiều chữ có cơ hội trực quan hóa phải sửa hoặc có lý do hợp lệ; không tính décor là minh họa."
         }
       ]
     },

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.4
+
+Add a slide-by-slide illustration check for visible objects, actions, safety conditions, and accidental answer disclosure. Bind the checked images to the exact PowerPoint and selected slide numbers. Keep technical demonstrations separate from scenario art and retain prior review contracts.
+
 ## 0.6.3
 
 Use native file locks on Windows and POSIX and close the temporary EDRP journal before atomic replacement. Add cross-platform CI, update installation and platform requirements, and include the MIT license.

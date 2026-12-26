@@ -1,6 +1,6 @@
 # Secondary School Lecture Slide
 
-**Phiên bản 0.6.3** · [Giấy phép MIT](LICENSE) · [Lịch sử thay đổi](CHANGELOG.md)
+**Phiên bản 0.6.4** · [Giấy phép MIT](LICENSE) · [Lịch sử thay đổi](CHANGELOG.md)
 
 Plugin Codex hỗ trợ giáo viên thiết kế và kiểm định bài giảng THCS Việt Nam. Plugin lập kế hoạch theo từng tiết, tạo PowerPoint chỉnh sửa được, giữ nhận diện giáo viên trong hồ sơ cục bộ và ghi lại bằng chứng sửa bài qua hai cổng PLAN và FINAL.
 
@@ -9,6 +9,7 @@ Plugin Codex hỗ trợ giáo viên thiết kế và kiểm định bài giảng
 Cần Codex CLI có lệnh `codex plugin` và Python 3.11 trở lên. Các lệnh Codex dùng được trong PowerShell, Terminal macOS và shell Linux.
 
 ```sh
+# Tag công khai gần nhất
 codex plugin marketplace add thanh727/secondary-school-lecture-slide-public --ref v0.6.3
 codex plugin add secondary-school-lecture-slide@secondary-school-lecture-tools
 codex plugin list --marketplace secondary-school-lecture-tools --json
@@ -23,6 +24,7 @@ Ví dụ: “Dùng skill secondary-school-lecture-slide để lập bài Khoa h�
 | Công việc | macOS và Windows | Linux |
 | --- | --- | --- |
 | Lập kế hoạch, kiểm kê OOXML, cổng PLAN/FINAL, sổ kinh nghiệm | Python 3.11+ | Python 3.11+ |
+| Kiểm tra tệp ảnh render trong hồ sơ minh họa | Pillow và Python 3.11+ | Cùng phụ thuộc |
 | Soạn hiệu ứng Appear, kiểm kê và tạo VBA | Python 3.11+ và `lxml` | Python 3.11+ và `lxml` để xử lý tệp cục bộ |
 | Trình chiếu PowerPoint, thực thi VBA được cho phép, kiểm định playback | Microsoft PowerPoint trên máy kiểm định | Kiểm định playback trên máy macOS hoặc Windows có PowerPoint |
 | Dựng video từ ảnh và audio đã duyệt | Pillow, FFmpeg và FFprobe, gồm H.264 `libx264` và AAC | Cùng phụ thuộc |

@@ -79,7 +79,7 @@ class TestLearning(unittest.TestCase):
                     "lesson-independent-review","lesson-learning-curator","lesson-curriculum-expert","lesson-subject-expert","lesson-graphic-illustrator","lesson-technical-graphics","lesson-asset-librarian","lesson-video-producer","lesson-animation-director"}
         self.assertEqual({p.parent.name for p in (ROOT / "skills").glob("*/SKILL.md")}, expected)
         manifest = json.loads((ROOT / ".codex-plugin/plugin.json").read_text())
-        self.assertEqual(manifest["version"], "0.6.3")
+        self.assertEqual(manifest["version"], "0.6.4")
 
 if __name__ == "__main__":
     unittest.main()
